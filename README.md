@@ -1,8 +1,8 @@
 # THE NINTH BELL OF VESKAR — 5 missions, 6 classes, 5 terrains, 12 abilities, 1 tolling bell
 
-![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/muhamadyusufseptian6-lab/makefun-best-turn-based-tactics-game-20261213-1600/rank.svg)
-![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/muhamadyusufseptian6-lab/makefun-best-turn-based-tactics-game-20261213-1600/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/muhamadyusufseptian6-lab/makefun-best-turn-based-tactics-game-20261213-1600/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/muhamadyusufseptian6-lab/makefun-best-turn-based-tactics-game-20261213-1600/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 
 A complete turn-based tactics campaign that plays offline in a desktop browser
 from its own static files — keyboard and mouse, no network request, no build step.
